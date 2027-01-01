@@ -6,11 +6,11 @@
         "vscode": {
             "extensions": [
                 "ms-toolsai.jupyter@2026.6.2026071501",
-                "ms-python.python@2026.11.2026110601",
-                "sourcery.sourcery@1.46.0",
+                "ms-python.python@2026.15.2026121701",
+                "sourcery.sourcery@1.47.0",
                 "GitHub.copilot@1.388.0",
-                "amazonwebservices.aws-toolkit-vscode@4.20.0",
-                "ms-python.pylint@2026.9.13301009"
+                "amazonwebservices.aws-toolkit-vscode@4.23.0",
+                "ms-python.pylint@2026.9.13491010"
             ]
         }
     },
